@@ -24,8 +24,9 @@ at this size.
 
 The raw 5090 output is in [`results/rtx5090/`](results/rtx5090/): both
 benchmark runs, the correctness test, both sanitizer runs, and kernel-only
-times. The T4 numbers come from a free Kaggle notebook. Its raw output is
-not in this repository.
+times. The T4 numbers come from a free Kaggle notebook. Its raw output is in
+[`results/t4/`](results/t4/): three benchmark runs and the end of a test run.
+Its `%peak` column is against the 5090's peak, so read the notes there first.
 
 ## The four versions
 
