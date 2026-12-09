@@ -1,1 +1,6 @@
 .DS_Store
+__pycache__/
+*.so
+build/
+*.nsys-rep
+*.ncu-rep
