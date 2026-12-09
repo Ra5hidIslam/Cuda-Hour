@@ -8,7 +8,7 @@
 
 #define threadsPerBlock 256
 
-_device__ __forceinline__ float warpReduceSum(float v) {
+__device__ __forceinline__ float warpReduceSum(float v) {
     for (int offset = 16; offset > 0; offset >>= 1)
         v += __shfl_down_sync(0xffffffff, v, offset);   // lane l gets v from lane l + offset
     return v;                                           // lane 0 holds the warp sum
