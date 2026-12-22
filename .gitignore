@@ -4,3 +4,4 @@ __pycache__/
 build/
 *.nsys-rep
 *.ncu-rep
+md_test
